@@ -1,0 +1,18 @@
+[
+    {
+        "name": "8GB DDR4 SODIMM",
+        "brand": "Crucial",
+        "price": 35,
+        "specs": "DDR4 2666MHz SODIMM",
+        "category": "RAM",
+        "family": "Notebook"
+    },
+    {
+        "name": "16GB DDR4 SODIMM",
+        "brand": "Kingston",
+        "price": 65,
+        "specs": "DDR4 3200MHz SODIMM",
+        "category": "RAM",
+        "family": "Notebook"
+    }
+]

@@ -1,0 +1,492 @@
+[
+    {
+        "name": "Samsung 990 Pro 1TB NVMe",
+        "brand": "Samsung",
+        "price": 129.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7450 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Samsung 990 Pro 2TB NVMe",
+        "brand": "Samsung",
+        "price": 199.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7450 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "WD Black SN850X 1TB NVMe",
+        "brand": "Western Digital",
+        "price": 119.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7300 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "WD Black SN850X 2TB NVMe",
+        "brand": "Western Digital",
+        "price": 189.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7300 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Crucial P5 Plus 1TB NVMe",
+        "brand": "Crucial",
+        "price": 89.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "6600 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Crucial P5 Plus 2TB NVMe",
+        "brand": "Crucial",
+        "price": 149.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "6600 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Kingston KC3000 1TB NVMe",
+        "brand": "Kingston",
+        "price": 109.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7000 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Kingston KC3000 2TB NVMe",
+        "brand": "Kingston",
+        "price": 179.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7000 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "ADATA XPG Gammix S70 Blade 1TB",
+        "brand": "ADATA",
+        "price": 99.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7400 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "ADATA XPG Gammix S70 Blade 2TB",
+        "brand": "ADATA",
+        "price": 159.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7400 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Samsung 980 Pro 1TB NVMe",
+        "brand": "Samsung",
+        "price": 89.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7000 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Samsung 980 Pro 2TB NVMe",
+        "brand": "Samsung",
+        "price": 149.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7000 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Crucial P3 Plus 1TB NVMe",
+        "brand": "Crucial",
+        "price": 69.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "5000 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Crucial P3 Plus 2TB NVMe",
+        "brand": "Crucial",
+        "price": 119.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "5000 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Kingston NV2 1TB NVMe",
+        "brand": "Kingston",
+        "price": 49.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "3500 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Kingston NV2 2TB NVMe",
+        "brand": "Kingston",
+        "price": 89.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "3500 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "ADATA Legend 800 1TB",
+        "brand": "ADATA",
+        "price": 59.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "3500 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "ADATA Legend 800 2TB",
+        "brand": "ADATA",
+        "price": 99.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "NVMe",
+            "speed": "3500 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 4.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Crucial T700 1TB NVMe",
+        "brand": "Crucial",
+        "price": 199.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "11700 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 5.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Crucial T700 2TB NVMe",
+        "brand": "Crucial",
+        "price": 349.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "11700 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 5.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "ADATA Legend 970 1TB",
+        "brand": "ADATA",
+        "price": 189.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "10000 MB/s",
+            "capacity": "1 TB",
+            "interface": "PCIe 5.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "ADATA Legend 970 2TB",
+        "brand": "ADATA",
+        "price": 299.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "10000 MB/s",
+            "capacity": "2 TB",
+            "interface": "PCIe 5.0",
+            "formFactor": "M.2 2280"
+        }
+    },
+    {
+        "name": "Samsung 870 EVO 500GB",
+        "brand": "Samsung",
+        "price": 49.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "SATA SSD",
+            "speed": "560 MB/s",
+            "capacity": "500 GB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Samsung 870 EVO 1TB",
+        "brand": "Samsung",
+        "price": 79.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "SATA SSD",
+            "speed": "560 MB/s",
+            "capacity": "1 TB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Crucial MX500 500GB",
+        "brand": "Crucial",
+        "price": 44.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "SATA SSD",
+            "speed": "560 MB/s",
+            "capacity": "500 GB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Crucial MX500 1TB",
+        "brand": "Crucial",
+        "price": 69.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "SATA SSD",
+            "speed": "560 MB/s",
+            "capacity": "1 TB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Kingston A400 480GB",
+        "brand": "Kingston",
+        "price": 34.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "SATA SSD",
+            "speed": "500 MB/s",
+            "capacity": "480 GB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Kingston A400 960GB",
+        "brand": "Kingston",
+        "price": 59.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "SATA SSD",
+            "speed": "500 MB/s",
+            "capacity": "960 GB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Seagate Barracuda 1TB HDD",
+        "brand": "Seagate",
+        "price": 39.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "HDD",
+            "speed": "7200 rpm",
+            "capacity": "1 TB",
+            "interface": "SATA III",
+            "formFactor": "3.5 inch"
+        }
+    },
+    {
+        "name": "Seagate Barracuda 2TB HDD",
+        "brand": "Seagate",
+        "price": 59.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "HDD",
+            "speed": "7200 rpm",
+            "capacity": "2 TB",
+            "interface": "SATA III",
+            "formFactor": "3.5 inch"
+        }
+    },
+    {
+        "name": "Seagate Barracuda 4TB HDD",
+        "brand": "Seagate",
+        "price": 89.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "HDD",
+            "speed": "7200 rpm",
+            "capacity": "4 TB",
+            "interface": "SATA III",
+            "formFactor": "3.5 inch"
+        }
+    },
+    {
+        "name": "Seagate Barracuda 8TB HDD",
+        "brand": "Seagate",
+        "price": 159.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "HDD",
+            "speed": "7200 rpm",
+            "capacity": "8 TB",
+            "interface": "SATA III",
+            "formFactor": "3.5 inch"
+        }
+    },
+    {
+        "name": "Western Digital Blue 1TB HDD",
+        "brand": "Western Digital",
+        "price": 39.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "HDD",
+            "speed": "5400 rpm",
+            "capacity": "1 TB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Western Digital Blue 2TB HDD",
+        "brand": "Western Digital",
+        "price": 59.99,
+        "category": "STORAGE",
+        "family": "Notebook",
+        "specs": {
+            "type": "HDD",
+            "speed": "5400 rpm",
+            "capacity": "2 TB",
+            "interface": "SATA III",
+            "formFactor": "2.5 inch"
+        }
+    },
+    {
+        "name": "Toshiba X300 4TB HDD",
+        "brand": "Toshiba",
+        "price": 99.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "HDD",
+            "speed": "7200 rpm",
+            "capacity": "4 TB",
+            "interface": "SATA III",
+            "formFactor": "3.5 inch"
+        }
+    }
+]

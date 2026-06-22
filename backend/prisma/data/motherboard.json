@@ -1,0 +1,1235 @@
+[
+    {
+        "name": "ASUS TUF Gaming X570-Plus WiFi",
+        "brand": "ASUS",
+        "price": 199.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "X570",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5100 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI MPG X570 Gaming Edge WiFi",
+        "brand": "MSI",
+        "price": 189.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "X570",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte X570 Aorus Elite",
+        "brand": "Gigabyte",
+        "price": 179.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "X570",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4733 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASRock B550 Steel Legend",
+        "brand": "ASRock",
+        "price": 149.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "B550",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4733 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI B550 Tomahawk",
+        "brand": "MSI",
+        "price": 159.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "B550",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4866 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte B550 Aorus Pro",
+        "brand": "Gigabyte",
+        "price": 169.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "B550",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime B450-Plus",
+        "brand": "ASUS",
+        "price": 89.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "B450",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4400 MHz",
+            "memorySlots": 4,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "MSI B450 Tomahawk Max",
+        "brand": "MSI",
+        "price": 99.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "B450",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4133 MHz",
+            "memorySlots": 4,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte B450 Aorus Elite",
+        "brand": "Gigabyte",
+        "price": 94.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "B450",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4133 MHz",
+            "memorySlots": 4,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "ASUS ROG Strix B450-F Gaming",
+        "brand": "ASUS",
+        "price": 109.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "B450",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4400 MHz",
+            "memorySlots": 4,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "ASUS ROG Strix X670E-F Gaming WiFi",
+        "brand": "ASUS",
+        "price": 349.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "X670E",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6400 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 5.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI MPG X670E Carbon WiFi",
+        "brand": "MSI",
+        "price": 379.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "X670E",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6600 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 5.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte X670 Aorus Elite AX",
+        "brand": "Gigabyte",
+        "price": 329.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "X670",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6400 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 5.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime X670-P WiFi",
+        "brand": "ASUS",
+        "price": 299.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "X670",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6200 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI PRO X670-P WiFi",
+        "brand": "MSI",
+        "price": 289.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "X670",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6200 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime B650-Plus",
+        "brand": "ASUS",
+        "price": 189.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "B650",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6200 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI B650 Tomahawk WiFi",
+        "brand": "MSI",
+        "price": 209.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "B650",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6400 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte B650 Aorus Elite AX",
+        "brand": "Gigabyte",
+        "price": 199.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "B650",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6200 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASRock B650 Pro RS",
+        "brand": "ASRock",
+        "price": 179.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "B650",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS TUF Gaming B650M-Plus WiFi",
+        "brand": "ASUS",
+        "price": 169.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "B650",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS ROG Strix Z790-F Gaming WiFi",
+        "brand": "ASUS",
+        "price": 399.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z790",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "7800 MHz",
+            "memorySlots": 4,
+            "maxMemory": "192GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 5.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI MPG Z790 Carbon WiFi",
+        "brand": "MSI",
+        "price": 379.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z790",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "7600 MHz",
+            "memorySlots": 4,
+            "maxMemory": "192GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 5.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte Z790 Aorus Elite AX",
+        "brand": "Gigabyte",
+        "price": 349.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z790",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "7600 MHz",
+            "memorySlots": 4,
+            "maxMemory": "192GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 5.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime Z690-P",
+        "brand": "ASUS",
+        "price": 199.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z690",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI PRO Z690-A WiFi",
+        "brand": "MSI",
+        "price": 219.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z690",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6200 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte Z690 UD AX",
+        "brand": "Gigabyte",
+        "price": 209.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z690",
+            "formFactor": "ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS TUF Gaming B660-Plus WiFi",
+        "brand": "ASUS",
+        "price": 159.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "B660",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5333 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI B660 Tomahawk WiFi",
+        "brand": "MSI",
+        "price": 169.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "B660",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte B660 Aorus Master",
+        "brand": "Gigabyte",
+        "price": 179.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "B660",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5333 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASRock B660 Pro RS",
+        "brand": "ASRock",
+        "price": 149.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "B660",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS ROG Strix Z590-E Gaming WiFi",
+        "brand": "ASUS",
+        "price": 329.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "Z590",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5333 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 4.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI MPG Z590 Gaming Carbon WiFi",
+        "brand": "MSI",
+        "price": 309.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "Z590",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5200 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 4.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte Z590 Aorus Elite AX",
+        "brand": "Gigabyte",
+        "price": 289.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "Z590",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe",
+                "PCIe 4.0"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime Z590-P",
+        "brand": "ASUS",
+        "price": 199.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "Z590",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4800 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI Z590-A Pro",
+        "brand": "MSI",
+        "price": 189.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "Z590",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4800 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS TUF Gaming B560-Plus WiFi",
+        "brand": "ASUS",
+        "price": 149.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "B560",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "5000 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI B560 Tomahawk WiFi",
+        "brand": "MSI",
+        "price": 159.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "B560",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4800 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte B560 Aorus Pro AX",
+        "brand": "Gigabyte",
+        "price": 169.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "B560",
+            "formFactor": "ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4800 MHz",
+            "memorySlots": 4,
+            "maxMemory": "128GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime H510M-A",
+        "brand": "ASUS",
+        "price": 79.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "H510",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "3200 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte H510M S2H",
+        "brand": "Gigabyte",
+        "price": 69.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "H510",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "3200 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime H410M-A",
+        "brand": "ASUS",
+        "price": 69.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "H410",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "2933 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte H410M S2H",
+        "brand": "Gigabyte",
+        "price": 64.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "H410",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "2933 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "MSI H410M Pro",
+        "brand": "MSI",
+        "price": 59.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1200",
+            "chipset": "H410",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "2933 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime H310M-K R2.0",
+        "brand": "ASUS",
+        "price": 54.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1151",
+            "chipset": "H310",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "2666 MHz",
+            "memorySlots": 2,
+            "maxMemory": "32GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte H310M S2H",
+        "brand": "Gigabyte",
+        "price": 52.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1151",
+            "chipset": "H310",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "2666 MHz",
+            "memorySlots": 2,
+            "maxMemory": "32GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "MSI H310M Pro-VDH Plus",
+        "brand": "MSI",
+        "price": 57.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1151",
+            "chipset": "H310",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "2666 MHz",
+            "memorySlots": 2,
+            "maxMemory": "32GB",
+            "storageInterface": [
+                "SATA III"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch"
+            ]
+        }
+    },
+    {
+        "name": "ASRock A520M-HDV",
+        "brand": "ASRock",
+        "price": 59.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "A520",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4733 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "Gigabyte A520M S2H",
+        "brand": "Gigabyte",
+        "price": 64.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "A520",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4733 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "ASUS Prime A520M-K",
+        "brand": "ASUS",
+        "price": 62.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM4",
+            "chipset": "A520",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR4",
+            "maxRamSpeed": "4600 MHz",
+            "memorySlots": 2,
+            "maxMemory": "64GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "3.5 inch",
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    },
+    {
+        "name": "MSI PRO B650M-P",
+        "brand": "MSI",
+        "price": 129.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "B650",
+            "formFactor": "Micro-ATX",
+            "ramType": "DDR5",
+            "maxRamSpeed": "6000 MHz",
+            "memorySlots": 2,
+            "maxMemory": "96GB",
+            "storageInterface": [
+                "SATA III",
+                "NVMe"
+            ],
+            "storageFormFactor": [
+                "2.5 inch",
+                "M.2"
+            ]
+        }
+    }
+]

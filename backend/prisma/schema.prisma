@@ -1,0 +1,56 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model PCFamily {
+  id                Int         @id @default(autoincrement())
+  name              String      @unique
+  description       String?
+  allowedComponents String[]
+  builds            Build[]
+  components        Component[]
+}
+
+model ComponentCategory {
+  id          Int         @id @default(autoincrement())
+  name        String      @unique
+  description String?
+  components  Component[]
+}
+
+model Component {
+  id         Int               @id @default(autoincrement())
+  name       String
+  brand      String
+  price      Float
+  specs      Json
+  categoryId Int
+  familyId   Int
+  buildItems BuildItem[]
+  category   ComponentCategory @relation(fields: [categoryId], references: [id])
+  family     PCFamily          @relation(fields: [familyId], references: [id])
+}
+
+model Build {
+  id         Int         @id @default(autoincrement())
+  name       String
+  familyId   Int
+  totalPrice Float       @default(0)
+  createdAt DateTime @default(now())
+  family     PCFamily    @relation(fields: [familyId], references: [id])
+  items      BuildItem[]
+}
+
+model BuildItem {
+  id          Int       @id @default(autoincrement())
+  buildId     Int
+  componentId Int
+  quantity    Int       @default(1)
+  build       Build     @relation(fields: [buildId], references: [id])
+  component   Component @relation(fields: [componentId], references: [id])
+}

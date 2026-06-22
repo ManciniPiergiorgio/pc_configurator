@@ -1,0 +1,470 @@
+[
+    {
+        "name": "Corsair Vengeance DDR5 32GB 6000MHz",
+        "brand": "Corsair",
+        "price": 129.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "G.Skill Trident Z5 RGB 32GB 6400MHz",
+        "brand": "G.Skill",
+        "price": 159.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6400 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Beast DDR5 32GB 6000MHz",
+        "brand": "Kingston",
+        "price": 119.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "TeamGroup T-Force Delta RGB DDR5 32GB 7200MHz",
+        "brand": "TeamGroup",
+        "price": 189.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "7200 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Corsair Dominator Platinum DDR5 32GB 6600MHz",
+        "brand": "Corsair",
+        "price": 199.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6600 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "G.Skill Ripjaws S5 DDR5 32GB 6000MHz",
+        "brand": "G.Skill",
+        "price": 119.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Patriot Viper Venom DDR5 32GB 6200MHz",
+        "brand": "Patriot",
+        "price": 139.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6200 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "ADATA XPG Lancer DDR5 32GB 6000MHz",
+        "brand": "ADATA",
+        "price": 109.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Crucial DDR5 32GB 5600MHz",
+        "brand": "Crucial",
+        "price": 99.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "5600 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Renegade DDR5 32GB 7200MHz",
+        "brand": "Kingston",
+        "price": 199.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "7200 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Corsair Vengeance DDR5 64GB 6000MHz",
+        "brand": "Corsair",
+        "price": 239.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "G.Skill Trident Z5 RGB 64GB 6400MHz",
+        "brand": "G.Skill",
+        "price": 279.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6400 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Beast DDR5 64GB 6000MHz",
+        "brand": "Kingston",
+        "price": 229.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "TeamGroup T-Force Delta RGB DDR5 64GB 7200MHz",
+        "brand": "TeamGroup",
+        "price": 329.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "7200 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "Corsair Dominator Platinum DDR5 64GB 6600MHz",
+        "brand": "Corsair",
+        "price": 349.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6600 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "Patriot Viper Venom DDR5 64GB 6200MHz",
+        "brand": "Patriot",
+        "price": 259.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6200 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "ADATA XPG Lancer DDR5 64GB 6000MHz",
+        "brand": "ADATA",
+        "price": 219.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "Crucial DDR5 64GB 5600MHz",
+        "brand": "Crucial",
+        "price": 199.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "5600 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Renegade DDR5 64GB 7200MHz",
+        "brand": "Kingston",
+        "price": 349.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "7200 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "Corsair Vengeance LPX DDR4 16GB 3200MHz",
+        "brand": "Corsair",
+        "price": 49.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "G.Skill Ripjaws V DDR4 16GB 3600MHz",
+        "brand": "G.Skill",
+        "price": 59.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3600 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Beast DDR4 16GB 3200MHz",
+        "brand": "Kingston",
+        "price": 44.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "TeamGroup T-Force Vulcan Z DDR4 16GB 3200MHz",
+        "brand": "TeamGroup",
+        "price": 39.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "Crucial Ballistix DDR4 16GB 3600MHz",
+        "brand": "Crucial",
+        "price": 54.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3600 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "Corsair Vengeance LPX DDR4 32GB 3200MHz",
+        "brand": "Corsair",
+        "price": 79.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "G.Skill Ripjaws V DDR4 32GB 3600MHz",
+        "brand": "G.Skill",
+        "price": 89.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3600 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Beast DDR4 32GB 3200MHz",
+        "brand": "Kingston",
+        "price": 74.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "TeamGroup T-Force Vulcan Z DDR4 32GB 3200MHz",
+        "brand": "TeamGroup",
+        "price": 69.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Crucial Ballistix DDR4 32GB 3600MHz",
+        "brand": "Crucial",
+        "price": 84.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3600 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Corsair Vengeance DDR5 SODIMM 32GB 5600MHz",
+        "brand": "Corsair",
+        "price": 129.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR5",
+            "speed": "5600 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Impact DDR5 SODIMM 32GB 5600MHz",
+        "brand": "Kingston",
+        "price": 119.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR5",
+            "speed": "5600 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Crucial DDR5 SODIMM 32GB 5200MHz",
+        "brand": "Crucial",
+        "price": 109.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR5",
+            "speed": "5200 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "TeamGroup Elite DDR5 SODIMM 32GB 5600MHz",
+        "brand": "TeamGroup",
+        "price": 119.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR5",
+            "speed": "5600 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "ADATA DDR5 SODIMM 32GB 4800MHz",
+        "brand": "ADATA",
+        "price": 99.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR5",
+            "speed": "4800 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "Corsair Vengeance DDR4 SODIMM 16GB 3200MHz",
+        "brand": "Corsair",
+        "price": 49.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "Kingston Fury Impact DDR4 SODIMM 16GB 3200MHz",
+        "brand": "Kingston",
+        "price": 44.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "Crucial DDR4 SODIMM 16GB 3200MHz",
+        "brand": "Crucial",
+        "price": 39.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "TeamGroup Elite DDR4 SODIMM 16GB 3200MHz",
+        "brand": "TeamGroup",
+        "price": 37.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    },
+    {
+        "name": "ADATA DDR4 SODIMM 16GB 3200MHz",
+        "brand": "ADATA",
+        "price": 36.99,
+        "category": "RAM",
+        "family": "Notebook",
+        "specs": {
+            "type": "DDR4",
+            "speed": "3200 MHz",
+            "modules": "2x8GB"
+        }
+    }
+]

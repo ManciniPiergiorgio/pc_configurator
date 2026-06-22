@@ -1,0 +1,562 @@
+[
+    {
+        "name": "NVIDIA GeForce RTX 4090",
+        "brand": "NVIDIA",
+        "price": 1999.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "24GB GDDR6X",
+            "tdp": 450,
+            "length": "304 mm",
+            "powerConnectors": "1x 16-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4080 Super",
+        "brand": "NVIDIA",
+        "price": 1299.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "16GB GDDR6X",
+            "tdp": 320,
+            "length": "300 mm",
+            "powerConnectors": "1x 16-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4070 Ti Super",
+        "brand": "NVIDIA",
+        "price": 899.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "16GB GDDR6X",
+            "tdp": 285,
+            "length": "285 mm",
+            "powerConnectors": "1x 16-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4070 Super",
+        "brand": "NVIDIA",
+        "price": 699.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "12GB GDDR6X",
+            "tdp": 220,
+            "length": "242 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "brand": "NVIDIA",
+        "price": 399.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 160,
+            "length": "244 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 3060",
+        "brand": "NVIDIA",
+        "price": 299.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "12GB GDDR6",
+            "tdp": 170,
+            "length": "242 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7900 XTX",
+        "brand": "AMD",
+        "price": 999.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "24GB GDDR6",
+            "tdp": 355,
+            "length": "287 mm",
+            "powerConnectors": "2x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7900 XT",
+        "brand": "AMD",
+        "price": 799.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "20GB GDDR6",
+            "tdp": 300,
+            "length": "276 mm",
+            "powerConnectors": "2x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7800 XT",
+        "brand": "AMD",
+        "price": 549.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "16GB GDDR6",
+            "tdp": 263,
+            "length": "267 mm",
+            "powerConnectors": "2x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7600",
+        "brand": "AMD",
+        "price": 269.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 165,
+            "length": "204 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+        "brand": "NVIDIA",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "16GB GDDR6",
+            "tdp": 150,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+        "brand": "NVIDIA",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "12GB GDDR6",
+            "tdp": 120,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "brand": "NVIDIA",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 105,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7600M XT",
+        "brand": "AMD",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 120,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7700S",
+        "brand": "AMD",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 100,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4060",
+        "brand": "NVIDIA",
+        "price": 299.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 115,
+            "length": "199 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 3050",
+        "brand": "NVIDIA",
+        "price": 229.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 130,
+            "length": "242 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce GTX 1660 Super",
+        "brand": "NVIDIA",
+        "price": 199.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "6GB GDDR6",
+            "tdp": 125,
+            "length": "229 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce GTX 1650",
+        "brand": "NVIDIA",
+        "price": 149.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "4GB GDDR5",
+            "tdp": 75,
+            "length": "170 mm",
+            "powerConnectors": "None",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7700 XT",
+        "brand": "AMD",
+        "price": 449.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "12GB GDDR6",
+            "tdp": 245,
+            "length": "267 mm",
+            "powerConnectors": "2x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 6700 XT",
+        "brand": "AMD",
+        "price": 349.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "12GB GDDR6",
+            "tdp": 230,
+            "length": "267 mm",
+            "powerConnectors": "1x 8-pin + 1x 6-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 6650 XT",
+        "brand": "AMD",
+        "price": 299.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 176,
+            "length": "249 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 6600",
+        "brand": "AMD",
+        "price": 229.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 132,
+            "length": "190 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 6500 XT",
+        "brand": "AMD",
+        "price": 169.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "4GB GDDR6",
+            "tdp": 107,
+            "length": "170 mm",
+            "powerConnectors": "None",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 2080 Super",
+        "brand": "NVIDIA",
+        "price": 399.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 250,
+            "length": "267 mm",
+            "powerConnectors": "1x 8-pin + 1x 6-pin",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 2070 Super",
+        "brand": "NVIDIA",
+        "price": 349.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 215,
+            "length": "267 mm",
+            "powerConnectors": "1x 8-pin + 1x 6-pin",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 2060",
+        "brand": "NVIDIA",
+        "price": 249.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "6GB GDDR6",
+            "tdp": 160,
+            "length": "229 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 580",
+        "brand": "AMD",
+        "price": 149.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "8GB GDDR5",
+            "tdp": 185,
+            "length": "241 mm",
+            "powerConnectors": "1x 8-pin",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 570",
+        "brand": "AMD",
+        "price": 129.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "4GB GDDR5",
+            "tdp": 150,
+            "length": "241 mm",
+            "powerConnectors": "1x 6-pin",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce GTX 1050 Ti",
+        "brand": "NVIDIA",
+        "price": 119.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "4GB GDDR5",
+            "tdp": 75,
+            "length": "145 mm",
+            "powerConnectors": "None",
+            "pciVersion": "PCIe 3.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "brand": "NVIDIA",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 85,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "brand": "NVIDIA",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "6GB GDDR6",
+            "tdp": 75,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "brand": "NVIDIA",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "6GB GDDR6",
+            "tdp": 115,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+        "brand": "NVIDIA",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "4GB GDDR6",
+            "tdp": 60,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 6800M",
+        "brand": "AMD",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "12GB GDDR6",
+            "tdp": 145,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 6700S",
+        "brand": "AMD",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 80,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 6600M",
+        "brand": "AMD",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 100,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "Intel Arc A770M",
+        "brand": "Intel",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "16GB GDDR6",
+            "tdp": 120,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "Intel Arc A730M",
+        "brand": "Intel",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "12GB GDDR6",
+            "tdp": 95,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    },
+    {
+        "name": "Intel Arc A550M",
+        "brand": "Intel",
+        "price": 0,
+        "category": "GPU",
+        "family": "Notebook",
+        "specs": {
+            "vram": "8GB GDDR6",
+            "tdp": 60,
+            "length": "Integrata",
+            "powerConnectors": "N/A",
+            "pciVersion": "PCIe 4.0"
+        }
+    }
+]

@@ -1,0 +1,522 @@
+[
+    {
+        "name": "NZXT H7 Flow",
+        "brand": "NZXT",
+        "price": 139.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "400 mm"
+        }
+    },
+    {
+        "name": "Fractal Design Meshify 2",
+        "brand": "Fractal Design",
+        "price": 159.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "491 mm"
+        }
+    },
+    {
+        "name": "Corsair 4000D Airflow",
+        "brand": "Corsair",
+        "price": 104.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "360 mm"
+        }
+    },
+    {
+        "name": "Corsair 5000D Airflow",
+        "brand": "Corsair",
+        "price": 174.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "White",
+            "gpuMaxLength": "420 mm"
+        }
+    },
+    {
+        "name": "Lian Li Lancool III",
+        "brand": "Lian Li",
+        "price": 149.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "435 mm"
+        }
+    },
+    {
+        "name": "Lian Li Lancool II Mesh",
+        "brand": "Lian Li",
+        "price": 99.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "White",
+            "gpuMaxLength": "384 mm"
+        }
+    },
+    {
+        "name": "Phanteks P500A",
+        "brand": "Phanteks",
+        "price": 129.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "435 mm"
+        }
+    },
+    {
+        "name": "Phanteks P400A",
+        "brand": "Phanteks",
+        "price": 89.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "420 mm"
+        }
+    },
+    {
+        "name": "Cooler Master MasterBox TD500 Mesh",
+        "brand": "Cooler Master",
+        "price": 109.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "White",
+            "gpuMaxLength": "410 mm"
+        }
+    },
+    {
+        "name": "Cooler Master H500",
+        "brand": "Cooler Master",
+        "price": 149.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "423 mm"
+        }
+    },
+    {
+        "name": "Thermaltake View 51 TG ARGB",
+        "brand": "Thermaltake",
+        "price": 199.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Medium",
+            "color": "White",
+            "gpuMaxLength": "440 mm"
+        }
+    },
+    {
+        "name": "Thermaltake S300 TG",
+        "brand": "Thermaltake",
+        "price": 89.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "360 mm"
+        }
+    },
+    {
+        "name": "Be Quiet! Pure Base 500DX",
+        "brand": "Be Quiet!",
+        "price": 119.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "369 mm"
+        }
+    },
+    {
+        "name": "Be Quiet! Silent Base 802",
+        "brand": "Be Quiet!",
+        "price": 169.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Medium",
+            "color": "White",
+            "gpuMaxLength": "432 mm"
+        }
+    },
+    {
+        "name": "Fractal Design Define 7",
+        "brand": "Fractal Design",
+        "price": 179.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Low",
+            "color": "Black",
+            "gpuMaxLength": "491 mm"
+        }
+    },
+    {
+        "name": "Fractal Design Pop Air",
+        "brand": "Fractal Design",
+        "price": 89.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "405 mm"
+        }
+    },
+    {
+        "name": "NZXT H510 Flow",
+        "brand": "NZXT",
+        "price": 89.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "381 mm"
+        }
+    },
+    {
+        "name": "NZXT H510 Elite",
+        "brand": "NZXT",
+        "price": 149.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Low",
+            "color": "White",
+            "gpuMaxLength": "368 mm"
+        }
+    },
+    {
+        "name": "Lian Li O11 Dynamic",
+        "brand": "Lian Li",
+        "price": 139.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "446 mm"
+        }
+    },
+    {
+        "name": "Lian Li O11 Dynamic EVO",
+        "brand": "Lian Li",
+        "price": 169.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "Medium",
+            "color": "White",
+            "gpuMaxLength": "455 mm"
+        }
+    },
+    {
+        "name": "Corsair 280X RGB",
+        "brand": "Corsair",
+        "price": 129.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "300 mm"
+        }
+    },
+    {
+        "name": "Cooler Master NR400",
+        "brand": "Cooler Master",
+        "price": 69.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "346 mm"
+        }
+    },
+    {
+        "name": "Fractal Design Meshify C Mini",
+        "brand": "Fractal Design",
+        "price": 99.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "315 mm"
+        }
+    },
+    {
+        "name": "Thermaltake S100 TG",
+        "brand": "Thermaltake",
+        "price": 59.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Medium",
+            "color": "White",
+            "gpuMaxLength": "330 mm"
+        }
+    },
+    {
+        "name": "Phanteks Evolv mATX",
+        "brand": "Phanteks",
+        "price": 129.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "319 mm"
+        }
+    },
+    {
+        "name": "NZXT H400i",
+        "brand": "NZXT",
+        "price": 119.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Low",
+            "color": "Black",
+            "gpuMaxLength": "411 mm"
+        }
+    },
+    {
+        "name": "Be Quiet! Pure Base 600",
+        "brand": "Be Quiet!",
+        "price": 89.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Low",
+            "color": "Black",
+            "gpuMaxLength": "425 mm"
+        }
+    },
+    {
+        "name": "SilverStone Precision PS15",
+        "brand": "SilverStone",
+        "price": 49.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "314 mm"
+        }
+    },
+    {
+        "name": "Cooler Master MasterBox Q300L",
+        "brand": "Cooler Master",
+        "price": 49.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "360 mm"
+        }
+    },
+    {
+        "name": "Thermaltake Versa H18",
+        "brand": "Thermaltake",
+        "price": 44.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Micro-ATX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "355 mm"
+        }
+    },
+    {
+        "name": "NZXT H1 V2",
+        "brand": "NZXT",
+        "price": 349.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Low",
+            "color": "Black",
+            "gpuMaxLength": "324 mm"
+        }
+    },
+    {
+        "name": "Cooler Master NR200",
+        "brand": "Cooler Master",
+        "price": 99.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "High",
+            "color": "White",
+            "gpuMaxLength": "330 mm"
+        }
+    },
+    {
+        "name": "Cooler Master NR200P",
+        "brand": "Cooler Master",
+        "price": 129.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "330 mm"
+        }
+    },
+    {
+        "name": "Lian Li Q58",
+        "brand": "Lian Li",
+        "price": 129.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "320 mm"
+        }
+    },
+    {
+        "name": "Fractal Design Terra",
+        "brand": "Fractal Design",
+        "price": 179.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Low",
+            "color": "Green",
+            "gpuMaxLength": "322 mm"
+        }
+    },
+    {
+        "name": "SilverStone SG13",
+        "brand": "SilverStone",
+        "price": 59.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "270 mm"
+        }
+    },
+    {
+        "name": "SilverStone RVZ03",
+        "brand": "SilverStone",
+        "price": 109.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Low",
+            "color": "Black",
+            "gpuMaxLength": "330 mm"
+        }
+    },
+    {
+        "name": "Thermaltake Core V1",
+        "brand": "Thermaltake",
+        "price": 49.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "High",
+            "color": "Black",
+            "gpuMaxLength": "285 mm"
+        }
+    },
+    {
+        "name": "Phanteks Evolv Shift XT",
+        "brand": "Phanteks",
+        "price": 169.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Medium",
+            "color": "Black",
+            "gpuMaxLength": "324 mm"
+        }
+    },
+    {
+        "name": "Jonsbo T8",
+        "brand": "Jonsbo",
+        "price": 89.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "Mini-ITX",
+            "airflow": "Medium",
+            "color": "Silver",
+            "gpuMaxLength": "295 mm"
+        }
+    }
+]

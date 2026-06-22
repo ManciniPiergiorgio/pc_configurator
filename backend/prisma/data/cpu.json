@@ -1,0 +1,572 @@
+[
+    {
+        "name": "Intel Core i9-14900K",
+        "brand": "Intel",
+        "price": 589.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 24,
+            "threads": 32,
+            "baseClock": "3.2 GHz",
+            "boostClock": "6.0 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i9-14900KF",
+        "brand": "Intel",
+        "price": 569.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 24,
+            "threads": 32,
+            "baseClock": "3.2 GHz",
+            "boostClock": "6.0 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i9-14900",
+        "brand": "Intel",
+        "price": 529.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 24,
+            "threads": 32,
+            "baseClock": "2.0 GHz",
+            "boostClock": "5.8 GHz",
+            "socket": "LGA1700",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "Intel Core i7-14700K",
+        "brand": "Intel",
+        "price": 429.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 20,
+            "threads": 28,
+            "baseClock": "3.4 GHz",
+            "boostClock": "5.6 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i7-14700KF",
+        "brand": "Intel",
+        "price": 409.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 20,
+            "threads": 28,
+            "baseClock": "3.4 GHz",
+            "boostClock": "5.6 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i7-14700",
+        "brand": "Intel",
+        "price": 379.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 20,
+            "threads": 28,
+            "baseClock": "2.1 GHz",
+            "boostClock": "5.4 GHz",
+            "socket": "LGA1700",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "Intel Core i5-14600K",
+        "brand": "Intel",
+        "price": 329.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 14,
+            "threads": 20,
+            "baseClock": "3.5 GHz",
+            "boostClock": "5.3 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i5-14600KF",
+        "brand": "Intel",
+        "price": 309.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 14,
+            "threads": 20,
+            "baseClock": "3.5 GHz",
+            "boostClock": "5.3 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i5-14500",
+        "brand": "Intel",
+        "price": 259.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 14,
+            "threads": 20,
+            "baseClock": "2.6 GHz",
+            "boostClock": "5.0 GHz",
+            "socket": "LGA1700",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "Intel Core i5-14400",
+        "brand": "Intel",
+        "price": 219.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 10,
+            "threads": 16,
+            "baseClock": "2.5 GHz",
+            "boostClock": "4.7 GHz",
+            "socket": "LGA1700",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 7950X3D",
+        "brand": "AMD",
+        "price": 699.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 16,
+            "threads": 32,
+            "baseClock": "4.2 GHz",
+            "boostClock": "5.7 GHz",
+            "socket": "AM5",
+            "tdp": "120W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 7950X",
+        "brand": "AMD",
+        "price": 589.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 16,
+            "threads": 32,
+            "baseClock": "4.5 GHz",
+            "boostClock": "5.7 GHz",
+            "socket": "AM5",
+            "tdp": "170W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 7900X3D",
+        "brand": "AMD",
+        "price": 549.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 12,
+            "threads": 24,
+            "baseClock": "4.4 GHz",
+            "boostClock": "5.6 GHz",
+            "socket": "AM5",
+            "tdp": "120W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 7900X",
+        "brand": "AMD",
+        "price": 469.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 12,
+            "threads": 24,
+            "baseClock": "4.7 GHz",
+            "boostClock": "5.6 GHz",
+            "socket": "AM5",
+            "tdp": "170W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 7900",
+        "brand": "AMD",
+        "price": 399.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 12,
+            "threads": 24,
+            "baseClock": "3.7 GHz",
+            "boostClock": "5.4 GHz",
+            "socket": "AM5",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "price": 399.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 8,
+            "threads": 16,
+            "baseClock": "4.2 GHz",
+            "boostClock": "5.0 GHz",
+            "socket": "AM5",
+            "tdp": "120W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 7 7700X",
+        "brand": "AMD",
+        "price": 329.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 8,
+            "threads": 16,
+            "baseClock": "4.5 GHz",
+            "boostClock": "5.4 GHz",
+            "socket": "AM5",
+            "tdp": "105W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 7 7700",
+        "brand": "AMD",
+        "price": 299.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 8,
+            "threads": 16,
+            "baseClock": "3.8 GHz",
+            "boostClock": "5.3 GHz",
+            "socket": "AM5",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 5 7600X",
+        "brand": "AMD",
+        "price": 249.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 6,
+            "threads": 12,
+            "baseClock": "4.7 GHz",
+            "boostClock": "5.3 GHz",
+            "socket": "AM5",
+            "tdp": "105W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 5 7600",
+        "brand": "AMD",
+        "price": 219.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 6,
+            "threads": 12,
+            "baseClock": "3.8 GHz",
+            "boostClock": "5.1 GHz",
+            "socket": "AM5",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 5 5600X",
+        "brand": "AMD",
+        "price": 159.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 6,
+            "threads": 12,
+            "baseClock": "3.7 GHz",
+            "boostClock": "4.6 GHz",
+            "socket": "AM4",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 7 5800X3D",
+        "brand": "AMD",
+        "price": 289.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 8,
+            "threads": 16,
+            "baseClock": "3.4 GHz",
+            "boostClock": "4.5 GHz",
+            "socket": "AM4",
+            "tdp": "105W"
+        }
+    },
+    {
+        "name": "Intel Core i9-13900K",
+        "brand": "Intel",
+        "price": 529.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 24,
+            "threads": 32,
+            "baseClock": "3.0 GHz",
+            "boostClock": "5.8 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i7-13700K",
+        "brand": "Intel",
+        "price": 379.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 16,
+            "threads": 24,
+            "baseClock": "3.4 GHz",
+            "boostClock": "5.4 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i5-13600K",
+        "brand": "Intel",
+        "price": 289.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 14,
+            "threads": 20,
+            "baseClock": "3.5 GHz",
+            "boostClock": "5.1 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i9-12900K",
+        "brand": "Intel",
+        "price": 349.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 16,
+            "threads": 24,
+            "baseClock": "3.2 GHz",
+            "boostClock": "5.2 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i7-12700K",
+        "brand": "Intel",
+        "price": 279.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 12,
+            "threads": 20,
+            "baseClock": "3.6 GHz",
+            "boostClock": "5.0 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i5-12600K",
+        "brand": "Intel",
+        "price": 219.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 10,
+            "threads": 16,
+            "baseClock": "3.7 GHz",
+            "boostClock": "4.9 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 5950X",
+        "brand": "AMD",
+        "price": 399.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 16,
+            "threads": 32,
+            "baseClock": "3.4 GHz",
+            "boostClock": "4.9 GHz",
+            "socket": "AM4",
+            "tdp": "105W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 5900X",
+        "brand": "AMD",
+        "price": 299.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 12,
+            "threads": 24,
+            "baseClock": "3.7 GHz",
+            "boostClock": "4.8 GHz",
+            "socket": "AM4",
+            "tdp": "105W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 7 5800X",
+        "brand": "AMD",
+        "price": 199.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 8,
+            "threads": 16,
+            "baseClock": "3.8 GHz",
+            "boostClock": "4.7 GHz",
+            "socket": "AM4",
+            "tdp": "105W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 5 5600",
+        "brand": "AMD",
+        "price": 129.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 6,
+            "threads": 12,
+            "baseClock": "3.5 GHz",
+            "boostClock": "4.4 GHz",
+            "socket": "AM4",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 5 5500",
+        "brand": "AMD",
+        "price": 99.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 6,
+            "threads": 12,
+            "baseClock": "3.6 GHz",
+            "boostClock": "4.2 GHz",
+            "socket": "AM4",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "Intel Core i3-13100F",
+        "brand": "Intel",
+        "price": 89.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 4,
+            "threads": 8,
+            "baseClock": "3.4 GHz",
+            "boostClock": "4.5 GHz",
+            "socket": "LGA1700",
+            "tdp": "60W"
+        }
+    },
+    {
+        "name": "Intel Core i3-12100F",
+        "brand": "Intel",
+        "price": 79.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 4,
+            "threads": 8,
+            "baseClock": "3.3 GHz",
+            "boostClock": "4.3 GHz",
+            "socket": "LGA1700",
+            "tdp": "60W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 3 4100",
+        "brand": "AMD",
+        "price": 69.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 4,
+            "threads": 8,
+            "baseClock": "3.8 GHz",
+            "boostClock": "4.0 GHz",
+            "socket": "AM4",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "Intel Core i3-10100F",
+        "brand": "Intel",
+        "price": 59.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 4,
+            "threads": 8,
+            "baseClock": "3.6 GHz",
+            "boostClock": "4.3 GHz",
+            "socket": "LGA1200",
+            "tdp": "65W"
+        }
+    },
+    {
+        "name": "AMD Athlon 3000G",
+        "brand": "AMD",
+        "price": 49.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 2,
+            "threads": 4,
+            "baseClock": "3.5 GHz",
+            "boostClock": "N/A",
+            "socket": "AM4",
+            "tdp": "35W"
+        }
+    }
+]

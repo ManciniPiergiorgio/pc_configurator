@@ -1,0 +1,509 @@
+[
+    {
+        "name": "Corsair RM750x",
+        "brand": "Corsair",
+        "price": 129.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Corsair RM850x",
+        "brand": "Corsair",
+        "price": 139.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Corsair RM1000x",
+        "brand": "Corsair",
+        "price": 179.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Focus GX-750",
+        "brand": "Seasonic",
+        "price": 119.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Focus GX-850",
+        "brand": "Seasonic",
+        "price": 139.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Focus GX-1000",
+        "brand": "Seasonic",
+        "price": 189.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "EVGA SuperNOVA 750 G6",
+        "brand": "EVGA",
+        "price": 129.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "EVGA SuperNOVA 850 G6",
+        "brand": "EVGA",
+        "price": 149.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "EVGA SuperNOVA 1000 G6",
+        "brand": "EVGA",
+        "price": 189.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "MSI MPG A750G",
+        "brand": "MSI",
+        "price": 119.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "MSI MPG A850G",
+        "brand": "MSI",
+        "price": 139.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "MSI MPG A1000G",
+        "brand": "MSI",
+        "price": 179.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Be Quiet! Pure Power 12 M 750W",
+        "brand": "Be Quiet!",
+        "price": 119.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Gold",
+            "modular": "Semi Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Be Quiet! Pure Power 12 M 850W",
+        "brand": "Be Quiet!",
+        "price": 139.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": "Semi Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Be Quiet! Pure Power 12 M 1000W",
+        "brand": "Be Quiet!",
+        "price": 169.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Gold",
+            "modular": "Semi Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Thermaltake Toughpower GF1 750W",
+        "brand": "Thermaltake",
+        "price": 109.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Thermaltake Toughpower GF1 850W",
+        "brand": "Thermaltake",
+        "price": 129.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Thermaltake Toughpower GF1 1000W",
+        "brand": "Thermaltake",
+        "price": 159.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "NZXT C750",
+        "brand": "NZXT",
+        "price": 119.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "NZXT C850",
+        "brand": "NZXT",
+        "price": 139.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Prime PX-750",
+        "brand": "Seasonic",
+        "price": 169.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "750W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Prime PX-850",
+        "brand": "Seasonic",
+        "price": 199.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Prime PX-1000",
+        "brand": "Seasonic",
+        "price": 249.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Corsair HX1000",
+        "brand": "Corsair",
+        "price": 229.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Corsair HX1200",
+        "brand": "Corsair",
+        "price": 259.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1200W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "EVGA SuperNOVA 1000 P6",
+        "brand": "EVGA",
+        "price": 239.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "EVGA SuperNOVA 1200 P6",
+        "brand": "EVGA",
+        "price": 279.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1200W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "SilverStone SX700-PT",
+        "brand": "SilverStone",
+        "price": 169.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "700W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "SFX"
+        }
+    },
+    {
+        "name": "SilverStone SX800-LTI",
+        "brand": "SilverStone",
+        "price": 199.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "800W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "SFX-L"
+        }
+    },
+    {
+        "name": "Cooler Master V850 SFX Platinum",
+        "brand": "Cooler Master",
+        "price": 189.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Platinum",
+            "modular": "Fully Modular",
+            "formFactor": "SFX"
+        }
+    },
+    {
+        "name": "Seasonic Prime TX-850",
+        "brand": "Seasonic",
+        "price": 259.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Prime TX-1000",
+        "brand": "Seasonic",
+        "price": 299.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Seasonic Prime TX-1300",
+        "brand": "Seasonic",
+        "price": 349.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1300W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Corsair AX1000",
+        "brand": "Corsair",
+        "price": 329.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Corsair AX1600i",
+        "brand": "Corsair",
+        "price": 499.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1600W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "EVGA SuperNOVA 1600 T2",
+        "brand": "EVGA",
+        "price": 449.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1600W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Thermaltake Toughpower TF1 1550W",
+        "brand": "Thermaltake",
+        "price": 399.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1550W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Be Quiet! Dark Power Pro 12 1200W",
+        "brand": "Be Quiet!",
+        "price": 349.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1200W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "Be Quiet! Dark Power Pro 12 1500W",
+        "brand": "Be Quiet!",
+        "price": 449.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1500W",
+            "certification": "80+ Titanium",
+            "modular": "Fully Modular",
+            "formFactor": "ATX"
+        }
+    }
+]

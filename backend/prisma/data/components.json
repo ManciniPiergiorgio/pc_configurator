@@ -1,0 +1,230 @@
+[
+    {
+        "name": "Intel Core i9-14900K",
+        "brand": "Intel",
+        "price": 589.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 24,
+            "threads": 32,
+            "baseClock": "3.2 GHz",
+            "boostClock": "6.0 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "Intel Core i7-14700K",
+        "brand": "Intel",
+        "price": 429.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 20,
+            "threads": 28,
+            "baseClock": "3.4 GHz",
+            "boostClock": "5.6 GHz",
+            "socket": "LGA1700",
+            "tdp": "125W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 9 7950X3D",
+        "brand": "AMD",
+        "price": 699.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 16,
+            "threads": 32,
+            "baseClock": "4.2 GHz",
+            "boostClock": "5.7 GHz",
+            "socket": "AM5",
+            "tdp": "120W"
+        }
+    },
+    {
+        "name": "AMD Ryzen 7 7800X3D",
+        "brand": "AMD",
+        "price": 399.99,
+        "category": "CPU",
+        "family": "Desktop",
+        "specs": {
+            "cores": 8,
+            "threads": 16,
+            "baseClock": "4.2 GHz",
+            "boostClock": "5.0 GHz",
+            "socket": "AM5",
+            "tdp": "120W"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4090",
+        "brand": "NVIDIA",
+        "price": 1599.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "24 GB GDDR6X",
+            "tdp": "450W",
+            "length": "304 mm"
+        }
+    },
+    {
+        "name": "NVIDIA GeForce RTX 4070 Super",
+        "brand": "NVIDIA",
+        "price": 649.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "12 GB GDDR6X",
+            "tdp": "220W",
+            "length": "285 mm"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7900 XTX",
+        "brand": "AMD",
+        "price": 999.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "24 GB GDDR6",
+            "tdp": "355W",
+            "length": "287 mm"
+        }
+    },
+    {
+        "name": "AMD Radeon RX 7800 XT",
+        "brand": "AMD",
+        "price": 499.99,
+        "category": "GPU",
+        "family": "Desktop",
+        "specs": {
+            "vram": "16 GB GDDR6",
+            "tdp": "263W",
+            "length": "276 mm"
+        }
+    },
+    {
+        "name": "Corsair Vengeance DDR5 32GB 6000MHz",
+        "brand": "Corsair",
+        "price": 129.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6000 MHz",
+            "modules": "2x16GB"
+        }
+    },
+    {
+        "name": "G.Skill Trident Z5 RGB 64GB 6400MHz",
+        "brand": "G.Skill",
+        "price": 249.99,
+        "category": "RAM",
+        "family": "Desktop",
+        "specs": {
+            "type": "DDR5",
+            "speed": "6400 MHz",
+            "modules": "2x32GB"
+        }
+    },
+    {
+        "name": "Samsung 990 Pro 1TB NVMe",
+        "brand": "Samsung",
+        "price": 129.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7450 MB/s",
+            "capacity": "1 TB"
+        }
+    },
+    {
+        "name": "WD Black SN850X 2TB NVMe",
+        "brand": "Western Digital",
+        "price": 199.99,
+        "category": "STORAGE",
+        "family": "Desktop",
+        "specs": {
+            "type": "NVMe",
+            "speed": "7300 MB/s",
+            "capacity": "2 TB"
+        }
+    },
+    {
+        "name": "Corsair RM850x",
+        "brand": "Corsair",
+        "price": 149.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "850W",
+            "certification": "80+ Gold",
+            "modular": true
+        }
+    },
+    {
+        "name": "Seasonic Focus GX-1000",
+        "brand": "Seasonic",
+        "price": 199.99,
+        "category": "PSU",
+        "family": "Desktop",
+        "specs": {
+            "wattage": "1000W",
+            "certification": "80+ Gold",
+            "modular": true
+        }
+    },
+    {
+        "name": "NZXT H7 Flow",
+        "brand": "NZXT",
+        "price": 139.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black"
+        }
+    },
+    {
+        "name": "Fractal Design Meshify 2",
+        "brand": "Fractal Design",
+        "price": 159.99,
+        "category": "CASE",
+        "family": "Desktop",
+        "specs": {
+            "formFactor": "ATX",
+            "airflow": "High",
+            "color": "Black"
+        }
+    },
+    {
+        "name": "ASUS ROG Strix B650E-F",
+        "brand": "ASUS",
+        "price": 259.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "B650E",
+            "formFactor": "ATX"
+        }
+    },
+    {
+        "name": "MSI Z790 Tomahawk WiFi",
+        "brand": "MSI",
+        "price": 289.99,
+        "category": "MOTHERBOARD",
+        "family": "Desktop",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z790",
+            "formFactor": "ATX"
+        }
+    }
+]
